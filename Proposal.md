@@ -19,10 +19,10 @@ Version 1 - Spring 2019
 
 ## Milestones
 
-- [] Syllabuild has a complete model (data structure)
-- [] Syllabuild can open a new syllabus and edit syllabus locally
-- [] Syllabuild can generate PDF and machine-readable form
-- [] Syllabuild has a backend for storing the plan
+- [ ] Syllabuild has a complete model (data structure)
+- [ ] Syllabuild can open a new syllabus and edit syllabus locally
+- [ ] Syllabuild can generate PDF and machine-readable form
+- [ ] Syllabuild has a backend for storing the plan
 
 ## Team
 
