@@ -30,12 +30,6 @@ Course Description : {
 	File(s)
 >}
 ```
-Course material:
-Course text:
-Title
-ISBN (optional)
-Link?
-Description (optional)
 
 Website:
 ```
