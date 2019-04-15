@@ -52,6 +52,7 @@ Hidden (?)(boolean)
 ```
 > Note: Hidden field may controlled by external auto mechanism. 
 
+
 For Note Object:
 ```
 Topic
