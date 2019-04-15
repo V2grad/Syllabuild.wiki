@@ -19,7 +19,7 @@ Course Description : {
 	File(s)
 >}
 ```
- Course material:
+Course material:
 Course text:
 Title
 ISBN (optional)
@@ -31,8 +31,8 @@ Title
 Link
 Description (optional)
 
-
 Semester Schedule: 
+```
 Week: (Date)
 Day: [
 Events:
@@ -42,15 +42,17 @@ Description (optional)
 File(s) (optional)
 Hidden (?)(boolean)
 ]
-
+```
 Note: Hidden field may controlled by external auto mechanism. 
 
 For Note Object:
+```
 Topic
 Course text:(same object as course text)
 Assignment
 Title
 Link (optional)
+```
 Description
 ```
 Contact Information: {
