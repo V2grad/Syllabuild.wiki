@@ -52,7 +52,7 @@ Assignment
 Title
 Link (optional)
 Description
-
+```
 Contact Information: {
 	Contact: [{
 		Name
@@ -69,7 +69,7 @@ Time(Regular Event): {
 	[Events]
 }
 
-	
+```	
 
 Virtual Field:
 Month
