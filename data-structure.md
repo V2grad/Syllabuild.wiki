@@ -1,16 +1,17 @@
-Course title
-Course Identification (the CRN)
-# Credits
-Room Location
-Meeting Days: time and days
+>Course title
+>Course Identification (the CRN)
 
-Prerequisites/Other Requirements
+>Credits
+>Room Location
+>Meeting Days: time and days
+
+>Prerequisites/Other Requirements
 
 // Rules, Policy
-Course Description : {
-	Title
-	Description: [Description]
-}
+>Course Description : {
+>	Title
+>	Description: [Description]
+>}
 
 Description: {
 	Text
