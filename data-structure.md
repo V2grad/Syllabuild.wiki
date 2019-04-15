@@ -1,25 +1,25 @@
->Course title
->Course Identification (the CRN)
+Course title
+Course Identification (the CRN)
 
->Credits
->Room Location
->Meeting Days: time and days
+Credits
+Room Location
+Meeting Days: time and days
 
->Prerequisites/Other Requirements
-
+Prerequisites/Other Requirements
+```
 // Rules, Policy
->Course Description : {
->	Title
->	Description: [Description]
-> }
+Course Description : {
+	Title
+	Description: [Description]
+}
 
-> Description: {
->	Text
->	Link(?)
->	File(s)
+ Description: {
+	Text
+	Link(?)
+	File(s)
 >}
-
-Course material:
+```
+ Course material:
 Course text:
 Title
 ISBN (optional)
