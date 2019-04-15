@@ -1,4 +1,4 @@
-Course overview
+Course overview 1
 ```
 Course title
 Course Identification (the CRN)
@@ -6,6 +6,15 @@ Credits
 Room Location
 Meeting Days: time and days
 Prerequisites/Other Requirements
+```
+course overview 2
+```
+Course material:
+Course text:
+Title
+ISBN (optional)
+Link?
+Description (optional)
 ```
 
 // Rules, Policy
