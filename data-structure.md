@@ -9,15 +9,15 @@
 
 // Rules, Policy
 >Course Description : {
-	Title
-	Description: [Description]
- }
+>	Title
+>	Description: [Description]
+> }
 
-Description: {
-	Text
-	Link(?)
-	File(s)
-}
+> Description: {
+>	Text
+>	Link(?)
+>	File(s)
+>}
 
 Course material:
 Course text:
