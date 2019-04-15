@@ -1,13 +1,15 @@
+Course overview
+```
 Course title
 Course Identification (the CRN)
-
 Credits
 Room Location
 Meeting Days: time and days
-
 Prerequisites/Other Requirements
 ```
+
 // Rules, Policy
+```
 Course Description : {
 	Title
 	Description: [Description]
@@ -27,9 +29,11 @@ Link?
 Description (optional)
 
 Website:
+```
 Title
 Link
 Description (optional)
+```
 
 Semester Schedule: 
 ```
