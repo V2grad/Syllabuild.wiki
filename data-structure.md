@@ -9,9 +9,9 @@
 
 // Rules, Policy
 >Course Description : {
->	Title
->	Description: [Description]
->}
+	Title
+	Description: [Description]
+ }
 
 Description: {
 	Text
