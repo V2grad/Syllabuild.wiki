@@ -1,7 +1,7 @@
 ## Front_end:
 
- -Javascript framework: Vue.js, Vue Rooter.
- -UI Design Library: Bootstrap.
+ 1. Javascript framework: Vue.js, Vue Rooter.
+ 2. UI Design Library: Bootstrap.
 
 ## Back_end:
 
