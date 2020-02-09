@@ -24,17 +24,6 @@ Version 1 - Spring 2019
 - [ ] Syllabuild can generate PDF and machine-readable form
 - [ ] Syllabuild has a backend for storing the plan
 
-## Team
-
-### Leader: 
-
-- Xinhao Luo (luox6@rpi.edu)
-
-### Members:
-
-- Kristofer Kwan (kwank2@rpi.edu)
-- Asura Shen (Shenz2@rpi.edu)
-    
 
 ## Links
 
